@@ -1,0 +1,2 @@
+megumi-film/deliverables/*_4K-UHD_master.mp4 filter=lfs diff=lfs merge=lfs -text
+megumi-film/deliverables/*_4K-UHD_silent.mp4 filter=lfs diff=lfs merge=lfs -text
