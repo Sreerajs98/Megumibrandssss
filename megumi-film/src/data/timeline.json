@@ -1,0 +1,24 @@
+{
+  "fps": 30,
+  "durationSeconds": 60,
+  "scenes": [
+    { "id": "s1", "title": "The Himalayan Origin", "start": 0, "end": 8 },
+    { "id": "s2", "title": "Discover the Golden Berry", "start": 8, "end": 16 },
+    { "id": "s3", "title": "The Science Inside", "start": 16, "end": 32 },
+    { "id": "s4", "title": "Nature Meets Refinement", "start": 32, "end": 42 },
+    { "id": "s5", "title": "Introducing MEGUMI", "start": 42, "end": 54 },
+    { "id": "s6", "title": "Signature Brand Ending", "start": 54, "end": 60 }
+  ],
+  "vo": [
+    { "clip": "s1_origin", "start": 1.4 },
+    { "clip": "s2_a", "start": 8.7 },
+    { "clip": "s2_b", "start": 10.35 },
+    { "clip": "s3_science", "start": 17.8 },
+    { "clip": "s4_refine", "start": 33.2 },
+    { "clip": "s5_a", "start": 44.4 },
+    { "clip": "s5_b", "start": 46.4 },
+    { "clip": "s6_a", "start": 55.0 },
+    { "clip": "s6_b", "start": 56.3 },
+    { "clip": "s6_c", "start": 58.0 }
+  ]
+}

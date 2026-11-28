@@ -1,0 +1,75 @@
+{
+  "voice": "af_heart",
+  "speed": 0.92,
+  "sampleRate": 24000,
+  "engine": "Kokoro-82M v1.0 (ONNX, Apache-2.0)",
+  "clips": {
+    "s1_origin": {
+      "text": "High in the majestic Himalayas, nature nurtures a remarkable golden berry.",
+      "phonemes": "hˈaɪ ɪnðə mɐdʒˈɛstɪk hˌɪməlˈeɪəz, nˈeɪtʃɚ nˈɜːtʃɚz ɐ ɹᵻmˈɑːɹkəbəl ɡˈoʊldən bˈɛɹi.",
+      "duration": 5.105,
+      "words": {}
+    },
+    "s2_a": {
+      "text": "This is Sea Buckthorn.",
+      "phonemes": "ðɪs ɪz sˈiː bˈʌkθɔːɹn.",
+      "duration": 1.329,
+      "words": {
+        "Sea": 0.467
+      }
+    },
+    "s2_b": {
+      "text": "A vibrant orange fruit that thrives in some of nature's most challenging landscapes.",
+      "phonemes": "ɐ vˈaɪbɹənt ˈɔɹɪndʒ fɹˈuːt ðæt θɹˈaɪvz ɪn sˌʌm ʌv nˈeɪtʃɚz mˈoʊst tʃˈæləndʒˌɪŋ lˈændskeɪps.",
+      "duration": 5.212,
+      "words": {}
+    },
+    "s3_science": {
+      "text": "Within this small fruit is a fascinating combination of naturally occurring vitamin C, fatty acids, polyphenols and carotenoids.",
+      "phonemes": "wɪðˌɪn ðɪs smˈɔːl fɹˈuːt ɪz ɐ fˈæsᵻnˌeɪɾɪŋ kˌɑːmbᵻnˈeɪʃən ʌv nˈætʃɚɹəli əkˈɜːɹɪŋ vˈaɪɾəmɪn sˈiː, fˈæɾi ˈæsɪdz, pˌɑːlifˈiːnɑːlz ænd kəɹˈɑːtənˌɔɪdz.",
+      "duration": 9.015,
+      "words": {
+        "vitamin": 4.377,
+        "fatty": 5.769,
+        "polyphenols": 6.985,
+        "carotenoids": 8.122
+      }
+    },
+    "s4_refine": {
+      "text": "Inspired by this extraordinary fruit, we are exploring a new way to bring Himalayan goodness into everyday life.",
+      "phonemes": "ɪnspˈaɪɚd baɪ ðɪs ɛkstɹˈɔːɹdɪnˌɛɹi fɹˈuːt, wiː ɑːɹ ɛksplˈɔːɹɪŋ ɐ nˈuː wˈeɪ tə bɹˈɪŋ hˌɪməlˈeɪən ɡˈʊdnəs ˌɪntʊ ˈɛvɹɪdˌeɪ lˈaɪf.",
+      "duration": 6.898,
+      "words": {}
+    },
+    "s5_a": {
+      "text": "Introducing MEGUMI.",
+      "phonemes": "ˌɪntɹədˈuːsɪŋ mɛɡˈuːmi.",
+      "duration": 1.446,
+      "words": {}
+    },
+    "s5_b": {
+      "text": "A new vision for premium natural wellness.",
+      "phonemes": "ɐ nˈuː vˈɪʒən fɔːɹ pɹˈiːmiəm nˈætʃɚɹəl wˈɛlnəs.",
+      "duration": 2.673,
+      "words": {}
+    },
+    "s6_a": {
+      "text": "MEGUMI.",
+      "phonemes": "mɛɡˈuːmi.",
+      "duration": 0.797,
+      "words": {}
+    },
+    "s6_b": {
+      "text": "Nature, Refined.",
+      "phonemes": "nˈeɪtʃɚ, ɹᵻfˈaɪnd.",
+      "duration": 1.384,
+      "words": {}
+    },
+    "s6_c": {
+      "text": "Coming soon.",
+      "phonemes": "kˈʌmɪŋ sˈuːn.",
+      "duration": 0.943,
+      "words": {}
+    }
+  }
+}
