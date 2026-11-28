@@ -89,9 +89,12 @@ python3 -I tools/make_srt.py out/megumi-film-en.srt
 
 # 5) render
 npx remotion render MegumiFilmPreview  out/megumi-preview-720p.mp4
-npx remotion render MegumiFilm4K       out/megumi-film-4k.mp4 --crf=18
-npx remotion render MegumiFilmVertical out/megumi-film-vertical-1080x1920.mp4 --crf=18
+npx remotion render MegumiFilm4K       out/megumi-film-4k-master.mp4 --crf=17
+npx remotion render MegumiFilmVertical out/megumi-film-vertical-1080x1920.mp4 --crf=17
 npx remotion still  Thumbnail          out/megumi-thumbnail-4k.png
+
+# 6) delivery encodes (yuv420p / TV range / BT.709 / faststart) -> deliverables/
+bash tools/deliver.sh
 ```
 
 Live editing: `npx remotion studio`.

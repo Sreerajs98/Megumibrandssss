@@ -77,4 +77,28 @@ Under the narration, the score is ducked by about 9 dB in the vocal band (300 Hz
 
 ## 4. Final render verification
 
-See the table appended below after the final renders.
+Renders: Remotion 4.0.540, SwiftShader WebGL, 4 CPU cores. 4K master render took 25 min;
+delivery encodes (`tools/deliver.sh`) convert Remotion's full-range BT.601-tagged output to
+broadcast-standard **yuv420p, TV range, BT.709**, with `+faststart`.
+
+| File | Resolution | Video | Audio | Frames | Duration | Size | Decode errors | Loudness |
+|---|---|---|---|---|---|---|---|---|
+| `MEGUMI_NatureRefined_60s_4K-UHD_master.mp4` | 3840×2160 | H.264 High 5.1, CRF 17 (≈30 Mb/s) | AAC-LC 48 kHz stereo 320 kb/s | 1800 | 60.0 s | 226.5 MB | 0 | −16.0 LUFS / −1.5 dBFS |
+| `MEGUMI_NatureRefined_60s_4K-UHD_share.mp4` | 3840×2160 | H.264 High 5.1, 2-pass 12 Mb/s | AAC 320 kb/s | 1800 | 60.0 s | 92.2 MB | 0 | −16.0 LUFS |
+| `MEGUMI_NatureRefined_60s_4K-UHD_silent.mp4` | 3840×2160 | as master | — | 1800 | 60.0 s | 224.1 MB | 0 | — |
+| `MEGUMI_NatureRefined_60s_Vertical_1080x1920.mp4` | 1080×1920 | H.264 High 4.2, CRF 18 | AAC 320 kb/s | 1800 | 60.0 s | 43.9 MB | 0 | −16.0 LUFS / −1.5 dBFS |
+| `MEGUMI_NatureRefined_60s_720p_review.mp4` | 1280×720 | H.264 High, CRF 20 | AAC 192 kb/s | 1800 | 60.0 s | 10.4 MB | 0 | −16.0 LUFS |
+
+Final-cut glitch scan (all 1800 frames): frame-to-frame changes above threshold occur **only**
+at the planned transitions (07.97–08.20 s light-wash crossfade, 15.77–15.87 s darken into
+Scene 03, 41.30–41.57 s dip to darkness). No unplanned jumps.
+
+Final frames spot-checked from the 4K master and vertical render at 9.5, 23.5, 27, 41.85,
+42.3, 45, 54.4 and 57 s — fixes #7 and #8 confirmed.
+
+## 5. Known limitations (not defects)
+
+- Scene 05 shows a labelled placeholder until the approved packaging is supplied.
+- Scene 06 uses a typographic stand-in until the original logo is supplied.
+- Scene 02 macro is soft at 4K because the supplied source area is ~300 px wide.
+- All photographic scenes are animated stills (2.5D), not live-action footage.
