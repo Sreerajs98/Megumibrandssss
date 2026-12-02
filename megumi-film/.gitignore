@@ -3,3 +3,5 @@ out/
 .cache/
 *.log
 public/audio/master-mix-prenorm.wav
+public/teaser/audio/teaser-mix-prenorm.wav
+__pycache__/

@@ -16,6 +16,10 @@ project, with Three.js shaders, an original synthesised score and AI narration.
 | Subtitles | English SRT (`tools/make_srt.py`) |
 | Loudness | −16 LUFS integrated, −1.5 dBTP |
 
+> **Also in this project: Teaser 01**, an 8-second vertical Instagram Reel (sunrise Himalayas →
+> cloud dive → dew-covered leaves → forest green). Fully original 3D/CGI. See `docs/TEASER_01.md`;
+> files are in `deliverables/teaser-01/`.
+
 ## 1. What's in each scene
 
 | # | Time | Scene | How it is built | Source imagery |

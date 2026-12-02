@@ -1,0 +1,10 @@
+{
+  "voice": "af_heart",
+  "speed": 0.88,
+  "text": "Some of nature's most beautiful secrets are yet to be discovered.",
+  "phonemes": "sˌʌm ʌv nˈeɪtʃɚz mˈoʊst bjˈuːɾifəl sˈiːkɹᵻts ɑːɹ jˈɛt təbi dɪskˈʌvɚd.",
+  "duration": 4.108,
+  "engine": "Kokoro-82M v1.0 (ONNX, Apache-2.0)",
+  "start": 1.45,
+  "end": 5.558
+}

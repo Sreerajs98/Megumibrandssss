@@ -78,3 +78,13 @@ No paid services, subscriptions or external generation APIs were used.
 - [ ] Confirm Remotion licence eligibility.
 - [ ] Decide whether to keep the AI narration or record a professional voice artist, and add an AI-voice disclosure where required.
 - [ ] Complete the claims review actions in `docs/CLAIMS_REVIEW.md`.
+
+---
+
+## Teaser 01 (8 s vertical Reel)
+
+Every picture and sound element of Teaser 01 is original: procedural 3D terrain, clouds, leaves
+and dew, synthesised music and nature sounds, and Kokoro-82M narration (Apache-2.0). No third-party
+imagery or audio is used, so nothing needs clearing. The supplied style reference
+(`source-assets/supplied/teaser-01-style-reference.png`) guided the look only and does not appear in the
+teaser. Full table: `docs/TEASER_01.md` §3.

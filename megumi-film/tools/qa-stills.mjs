@@ -11,10 +11,11 @@ const serveUrl = await bundle({ entryPoint: path.resolve("src/index.ts") });
 const browserExecutable =
   "/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell";
 const chromiumOptions = { gl: "swangle" };
-const composition = await selectComposition({ serveUrl, id: compId, browserExecutable, chromiumOptions });
+const envVariables = Object.fromEntries(Object.entries(process.env).filter(([k]) => k.startsWith("REMOTION_")));
+const composition = await selectComposition({ serveUrl, id: compId, browserExecutable, chromiumOptions, envVariables });
 for (const s of secs) {
   const frame = Math.min(Math.round(parseFloat(s) * composition.fps), composition.durationInFrames - 1);
   const output = path.join(outDir, `${compId}-${String(s).padStart(5, "0")}s.png`);
-  await renderStill({ serveUrl, composition, frame, output, browserExecutable, chromiumOptions, timeoutInMilliseconds: 120000 });
+  await renderStill({ serveUrl, composition, frame, output, browserExecutable, chromiumOptions, envVariables, timeoutInMilliseconds: 120000 });
   console.log("wrote", output);
 }

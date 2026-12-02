@@ -102,3 +102,34 @@ Final frames spot-checked from the 4K master and vertical render at 9.5, 23.5, 2
 - Scene 06 uses a typographic stand-in until the original logo is supplied.
 - Scene 02 macro is soft at 4K because the supplied source area is ~300 px wide.
 - All photographic scenes are animated stills (2.5D), not live-action footage.
+
+---
+
+## Teaser 01 (8 s vertical Reel) — QA
+
+### Defects found and fixed during production
+
+| # | Defect | Fix |
+|---|---|---|
+| T1 | Blobby, unrealistic terrain from the first noise generator | Replaced with isotropic spectral ridged noise + particle hydraulic erosion |
+| T2 | Hard horizontal line at eye level (foreground cloud sheets were skipped for every ray above the horizon) | Separate visibility limit for the cloud sheets |
+| T3 | Faint seam at the horizon (fog integral precision near horizontal rays) | Numerically stable fog formula |
+| T4 | Camouflage-like snow blotches | Curvature-based snow/rock split (rock on wind-scoured ribs, snow in couloirs), ragged multi-scale snow edges, rock strata and bump detail |
+| T5 | Mountain shot too dark and backlit | Sun moved to the side/behind; warmer sunrise colour; less haze, deeper blue shadows |
+| T6 | Thin lines radiating from leaf tips (NaN in the blade width, then a half-coverage line through each tip) | Clamped width; signed-distance edge |
+| T7 | Leaf shot flat and illustrative | Darker emerald background, fewer and more varied bokeh, softer light shafts, fold/translucency shading, epidermis bump texture, higher-contrast refracting drops |
+| T8 | Possible colour pop where the two white frames meet | True crossfade from the cloud whiteout into the leaf shot |
+| T9 | 4K master at 122 Mb/s (film grain) | Capped at 70 Mb/s, visually identical |
+
+### Final verification (delivered files)
+
+| File | Resolution | Video | Audio | Frames | Duration | Size | Decode errors | Loudness |
+|---|---|---|---|---|---|---|---|---|
+| `MEGUMI_Teaser01_8s_Reel_2160x3840_4K.mp4` | 2160×3840 | H.264 High, CRF 17 capped at 70 Mb/s, yuv420p, BT.709 TV range | AAC-LC 48 kHz 320 kb/s | 240 | 8.0 s | 72.3 MB | 0 | −14.2 LUFS / −1.0 dBFS |
+| `MEGUMI_Teaser01_8s_Reel_1080x1920.mp4` | 1080×1920 (Lanczos from 4K) | H.264 High, CRF 17, yuv420p, BT.709 TV range | AAC-LC 48 kHz 256 kb/s | 240 | 8.0 s | 10.9 MB | 0 | −14.3 LUFS / −1.0 dBFS |
+
+- **Narration:** Whisper `small.en` on the final mix returns *"Some of nature's most beautiful secrets are yet to be discovered."* word for word. Start 1.45 s; "discovered" at 4.78 s, as the camera breaks into the cloud.
+- **Glitch scan** (frame-to-frame difference, all 240 frames): no isolated single-frame spikes. The larger changes are smooth ramps during the cloud dive (3.9–4.8 s) and the focus pull (5.3–5.7 s).
+- **End frame:** solid; manual BT.709 decode gives RGB (9, 40, 28) against the `#0B2A1D` target (11, 42, 29), which is 8-bit range rounding.
+- **Native-4K crops** inspected for both shots: the mountain's rock/snow detail and the leaf epidermis and drops hold at 4K.
+- **Content check:** no text, logo, packaging, berries, claims or watermark in any frame.
